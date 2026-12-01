@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://spsiamahmed.github.io/ssc-gpa-calculator/sitemap.xml
